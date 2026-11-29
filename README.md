@@ -54,7 +54,7 @@ Le dépôt contient un notebook Jupyter qui charge les données, les nettoie, ca
 
 ```
 Immobilier_Mini-Projet/
-├── main.ipynb   # Notebook : nettoyage, analyse et graphiques
+├── main.ipynb             # Notebook : nettoyage, analyse et graphiques
 ├── housing.csv            # Jeu de données (California Housing Prices)
 ├── requirements.txt       # Dépendances Python
 ├── .gitignore             # Fichiers exclus du dépôt
@@ -176,12 +176,9 @@ Le notebook se termine par une cellule de conclusion.
 | `groupe_revenu` | `pd.qcut(median_income, 4)` | Quatre groupes de revenu de taille égale : *Bas*, *Moyen-bas*, *Moyen-haut*, *Haut* |
 | `ratio` | `median_house_value / (median_income × 10 000)` | Rapport prix/revenu annuel : nombre d'années de revenu médian nécessaires pour acheter |
 
-## 👥 Auteurs
-
-**Groupe 8**
+## 👥 Auteur
 
 - EL BASRI Mohammed Amine
-- EL BAGHDADI Saad
 
 ## 📜 Licence
 
