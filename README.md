@@ -2,7 +2,6 @@
 
 Mini-projet d'analyse de données sur les prix de l'immobilier en Californie, réalisé avec **Python**, **pandas** et **matplotlib**.
 
-> **Groupe 8** · Département Génie Informatique · Filière Informatique Décisionnelle et Intelligence Artificielle · Année universitaire 2025/2026
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![pandas](https://img.shields.io/badge/pandas-analyse-150458)
@@ -55,7 +54,7 @@ Le dépôt contient un notebook Jupyter qui charge les données, les nettoie, ca
 
 ```
 Immobilier_Mini-Projet/
-├── projet_groupe8.ipynb   # Notebook : nettoyage, analyse et graphiques
+├── main.ipynb   # Notebook : nettoyage, analyse et graphiques
 ├── housing.csv            # Jeu de données (California Housing Prices)
 ├── requirements.txt       # Dépendances Python
 ├── .gitignore             # Fichiers exclus du dépôt
@@ -114,12 +113,12 @@ Cette commande installe `pandas`, `matplotlib` et `jupyter`.
 ### 5. Lancer le notebook
 
 ```bash
-jupyter notebook projet_groupe8.ipynb
+jupyter notebook main.ipynb
 ```
 
 Votre navigateur s'ouvre avec le notebook. Cliquez sur **Run → Run All Cells** (ou **Kernel → Restart & Run All**) pour tout exécuter.
 
-> 💡 Vous pouvez aussi ouvrir `projet_groupe8.ipynb` dans **VS Code** (avec l'extension *Jupyter*) ou dans **JupyterLab**.
+> 💡 Vous pouvez aussi ouvrir `main.ipynb` dans **VS Code** (avec l'extension *Jupyter*) ou dans **JupyterLab**.
 
 ### 6. Résolution des problèmes
 
@@ -140,7 +139,7 @@ deactivate
 
 ## 📓 Contenu du notebook
 
-Le notebook `projet_groupe8.ipynb` est organisé en quatre parties.
+Le notebook `main.ipynb` est organisé en quatre parties.
 
 ### 1. Chargement
 Importation de `pandas` et `matplotlib`, puis lecture de `housing.csv` dans un `DataFrame`.
